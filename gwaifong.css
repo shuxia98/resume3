@@ -1,0 +1,50 @@
+/* GWAIFONG artwork, scoped to the project and its two index entries. */
+.project-grid--three .card-image.gwaifong-cover {aspect-ratio:1122/1402}
+.gwaifong-cover img, .project-link:hover .gwaifong-cover img {object-fit:contain;transform:none}
+.cuts .cut-hk-pals img {object-position:50% 86%}
+.plate.art-hk-pals figure {align-items:center}
+.plate.art-hk-pals img {height:auto}
+.gwaifong .pals-heading {align-items:end;margin-bottom:clamp(20px,3vw,46px)}
+.gwaifong-mark {height:auto;width:clamp(146px,14vw,226px);margin:0 0 .85rem}
+.gwaifong .posters {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0}
+.gwaifong .posters a {display:block;min-width:0;cursor:zoom-in}
+.gwaifong .posters a:focus-visible {position:relative;z-index:1}
+.gwaifong .posters img {width:100%;height:auto}
+.poster-links {display:flex;align-items:center;justify-content:space-between;gap:12px;padding:.4rem 0 .82rem}
+.poster-links span {color:var(--muted);font-size:14px}
+.gwaifong .case-facts {margin-top:0}
+.gwaifong .pals article,.gwaifong-trim {grid-template-columns:minmax(0,.66fr) minmax(0,1.34fr);gap:4vw}
+.gwaifong .pals article > div,.gwaifong-trim > div {min-width:0}
+.gwaifong-trim {display:grid;align-items:center;border-top:1px solid var(--line);padding-block:clamp(28px,4vw,60px);margin-bottom:clamp(32px,5vw,78px)}
+.gwaifong-trim h2 {font:500 clamp(24px,2vw,36px)/1.35 var(--serif)}
+.gwaifong-trim p {font-size:clamp(16px,1.2vw,19px);line-height:1.85;color:var(--muted);margin-top:1em}
+.gwaifong .pals {margin-bottom:0}
+.gwaifong .lightbox:has(img[src$="-poster.png"]) {width:min(92vw,calc(80dvh - 5rem));min-width:min(92vw,380px)}
+.gwaifong .lightbox figcaption {font-size:14px}
+@media(max-width:850px) {
+  .gwaifong .pals article,.gwaifong-trim {grid-template-columns:minmax(0,1fr);gap:20px}
+  .gwaifong .pals-heading {gap:14px}
+  .gwaifong .pals-heading>p {line-height:1.75}
+  .gwaifong .pals article p {margin-top:.72em}
+}
+@media(max-width:680px) {
+  .gwaifong .posters {grid-template-columns:repeat(2,minmax(0,1fr));margin-inline:calc(-1 * var(--gutter))}
+  .gwaifong .pals-heading>div {display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .gwaifong-mark {order:1;width:36%;max-width:166px;margin:0}
+  .gwaifong .pals-heading h1 {font-size:clamp(36px,11vw,49px);letter-spacing:-.04em}
+  .gwaifong .poster-links span {font-size:13px}
+  .gwaifong .pals article .gallery-link,.gwaifong-trim .gallery-link {margin-inline:calc(-1 * var(--gutter))}
+  .gwaifong .pals article .gallery-figure,.gwaifong-trim .gallery-figure {width:100%}
+  .gwaifong figcaption {font-size:13px}
+}
+/* At phone width the drawing would be smaller in the dialog than on the page. */
+@media(max-width:960px){
+  .gwaifong .lightbox:not(:has(img[src$="-poster.png"])) figure {overflow-x:auto;overscroll-behavior-x:contain}
+  .gwaifong .lightbox:not(:has(img[src$="-poster.png"])) figure img {width:max(100%,min(1080px,calc(255vw - 140px),calc(300dvh - 27rem)));max-width:none;max-height:none;height:auto}
+  .gwaifong .lightbox:not(:has(img[src$="-poster.png"])) figcaption {position:sticky;left:0}
+}
+@media(max-width:960px) and (orientation:portrait){
+  .gwaifong .lightbox:not(:has(img[src$="-poster.png"])) .close-row:after {content:"← 左右滑动 →";order:1;color:var(--muted);font-size:12px}
+  .gwaifong .lightbox .close-row button {order:2}
+  .gwaifong .lightbox .close-row {gap:6px;font-size:14px}
+}
